@@ -1,1 +1,15 @@
 Welcome to the docs-student wiki! Here you will find resources to help you with using Git and GitHub.
+
+## Contents
+
+* [GitHub Sign-Up](GitHub-SignUp)
+* [Understanding Git](Understanding-Git)
+* [Using Git on the Command Line](Using-Git-on-Command-Line)
+    * create repo
+    * add file
+    * commit
+    * add remote
+    * push to remote
+* [Using Git with Visual Studio]()[todo]
+* [Using Git with Eclipse]()[todo]
+* [Resources](Resources)
