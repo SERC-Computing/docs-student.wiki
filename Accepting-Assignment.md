@@ -16,6 +16,7 @@ Some of the settings on this repo will be controlled by your lecturer. This make
 If you haven't accepted an assignment for this module before, you will first have to join the Classroom. We use your SERC email address to identify you.
 
 * find your email address in the list and _click_ on it.
+* if you *can't* find your email address in the list, _click_ 'Skip'.
 
 You will then be taken to the 'Accept Assignment' page.
 
