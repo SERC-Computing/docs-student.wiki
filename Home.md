@@ -12,4 +12,6 @@ Welcome to the docs-student wiki! Here you will find resources to help you with 
     * push to remote
 * [Using Git with Visual Studio]()[todo]
 * [Using Git with Eclipse]()[todo]
+* [Accepting a GitHub Classroom Assignment]()
+* [Resolve Merge Conflict]() [todo](see: https://blog.github.com/2018-08-22-merge-conflicts-in-the-classroom/)
 * [Resources](Resources)
