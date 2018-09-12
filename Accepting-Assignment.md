@@ -47,6 +47,8 @@ When the repository creation process has finished, you will see this page. The p
 
 You can find the URL for the repository by clicking the 'Clone or download' button. The URL is in the text box. You use this for adding the repository as a remote for your local repo, or for cloning this repo.
 
+[How to add a remote repository to your local repo](Adding-a-Remote)
+
 <br>
 
 ### Adding Branch for Feedback
