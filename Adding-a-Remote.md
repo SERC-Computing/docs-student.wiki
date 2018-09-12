@@ -15,7 +15,7 @@ Instructions for adding a remote using a command line are [here](Using-Git-on-Co
 
 ## Visual Studio
 
-Instructions for adding a remote in Visual Studio are [here](Using-Git-in-Visual-Studio#add-remote)
+Instructions for adding a remote in Visual Studio are [here](Using-Git-with-Visual-Studio#add-remote)
 
 <br>
 
