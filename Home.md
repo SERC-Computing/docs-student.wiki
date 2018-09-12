@@ -13,5 +13,6 @@ Welcome to the docs-student wiki! Here you will find resources to help you with 
 * [Using Git with Visual Studio]()[todo]
 * [Using Git with Eclipse]()[todo]
 * [Accepting a GitHub Classroom Assignment]()
+* [Using Pull Request to ask for Feedback](Pull-Request-Asking-For-Feedback)
 * [Resolve Merge Conflict]() [todo](see: https://blog.github.com/2018-08-22-merge-conflicts-in-the-classroom/)
 * [Resources](Resources)
