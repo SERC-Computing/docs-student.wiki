@@ -30,7 +30,7 @@ git init
 ## Add Files
 
 ```bash
-git add filename
+git add [filename]
 ```
 
 ## Commit
@@ -42,7 +42,7 @@ git commit -m "comment on what your are committing"
 ## Add Remote
 
 ```bash
-git remote add origin URL
+git remote add origin [URL]
 ```
 
 You can find the remote URL on GitHub by clicking the 'Clone or download' button on the projects page.
@@ -70,5 +70,30 @@ This will show a summary of the current status of the repo, what files have chan
 git log --graph
 ```
 This will show a list of all the commits, starting with the most recent.
+
+```bash
+git branch -a
+```
+`git branch` will show all the local branches in the current git repo. `git branch -a` will show all the branches, including remote branches.
+
+```bash
+git branch [new-branch-name]
+```
+To create anew branch, type 'git branch' followed by the new branch name. eg: `git branch feature-dev`
+
+```bash
+git checkout [branch-name]
+```
+To switch to a branch, use the 'checkout' command. This will change the code in the working tree to that in the branch. (You can also use `git checkout` with commit ids and tag names.)
+
+```bash
+git checkout -b [new-branch-name]
+```
+To create a new branch and switch to that branch out in one command, you can use the '-b' switch with the checkout command to create a new branch as you check it out.
+
+```bash
+git branch feedback --orphan
+```
+To create a detached branch (one that has no parent commits) you can use the '--orphan' switch with the branch command.
 
 ![git bash](assets/gitbash-image9.png)
